@@ -1,0 +1,26 @@
+server:
+  port: 86
+
+spring:
+  application:
+    name: MsProducto
+  
+  datasource:
+    url: jdbc:postgresql://localhost:5439/db_producto
+    username: admin
+    password: admin123
+    driver-class-name: org.postgresql.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+    show-sql: false
+    open-in-view: false
+  
+  output:
+    ansi:
+      enabled: always
