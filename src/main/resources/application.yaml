@@ -1,0 +1,14 @@
+server:
+  port: 85
+spring:
+  application:
+    name: MsUsuario
+  data:
+    mongodb:
+      # Configuration for Docker and local development
+      host: ${SPRING_DATA_MONGODB_HOST:localhost}
+      port: ${SPRING_DATA_MONGODB_PORT:27019}
+      database: ${SPRING_DATA_MONGODB_DATABASE:db_usuario}
+      username: ${SPRING_DATA_MONGODB_USERNAME:root}
+      password: ${SPRING_DATA_MONGODB_PASSWORD:12456789}
+      authentication-database: ${SPRING_DATA_MONGODB_AUTHENTICATION_DATABASE:admin}
