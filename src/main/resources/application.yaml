@@ -1,0 +1,18 @@
+server:
+  port: 87
+spring:
+  application:
+    name: MsOperacion
+  datasource:
+    url: jdbc:mysql://localhost:3309/db_operacion
+    username: operacion_user
+    password: operacion_pass
+    driver-class-name: com.mysql.cjs.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
